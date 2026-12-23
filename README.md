@@ -6,7 +6,7 @@ Sou o Levir, tenho 27 anos, moro em Fortaleza e trabalho com qualidade de softwa
 
 Hoje estudo e pratico **Forward Deployed Engineering**: levar IA para dentro do trabalho real das pessoas, integrada aos sistemas que elas já usam.
 
-**[💬 LinkedIn](https://www.linkedin.com/in/levirlemos)** · **[🌐 Portfólio](https://portifolio-next-omega.vercel.app/)** · **[🏢 RivelSec](https://rivelsec.com)**
+**[💬 LinkedIn](https://www.linkedin.com/in/levirlemos)** · **[🌐 Portfólio](https://levircesar.github.io/)** · **[🏢 RivelSec](https://rivelsec.com)**
 
 ## 🚀 Projetos no ar
 
